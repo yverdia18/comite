@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Base de datos y backups (NO subir)
+*.db
+*.db-shm
+*.db-wal
+backups/
+exportaciones/
+importaciones/
+
+# Configuración local
+config.ini
+*.log
+
+# Archivos basura
+nul
+duplicados.png
+tree.py
+
+# IDE
+.idea/
+.vscode/
+*.swp

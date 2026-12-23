@@ -1,0 +1,603 @@
+==============================================================================
+ INSPECCION DE BASE DE DATOS SQLITE EXTERNA
+==============================================================================
+Archivo:    D:\1. TRABAJO\2026\7. PCC\PCC\2026\App_ Cotizacion\cont_pcc.db
+Tamano:     98,304 bytes
+Modificado: 2026-11-13 13:35:23
+Encoding:   UTF-8
+Integridad: ok
+Claves foraneas: 0 problema(s)
+Tablas: 9 | Vistas: 0
+
+==============================================================================
+ TABLAS Y VISTAS
+==============================================================================
+  - Núcleo_I_15: 21 fila(s)
+  - Núcleo_I_2: 10 fila(s)
+  - Núcleo_I_23: 348 fila(s)
+  - Núcleo_I_27: 10 fila(s)
+  - Núcleo_I_32: 30 fila(s)
+  - Núcleo_I_47: 22 fila(s)
+  - Núcleo_I_6: 16 fila(s)
+  - Núcleo_I_7: 15 fila(s)
+  - militantes: 90 fila(s)
+
+------------------------------------------------------------------------------
+TABLA: militantes  (90 fila(s), 4 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - nucleo: TEXT
+    - ci: TEXT
+    - nombre: TEXT
+  Muestra (1 fila(s)):
+    id=8 | nucleo=Núcleo_I_23 | ci=94081641324 | nombre=Yanier Verdia Diaz
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_15  (21 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=1 | CI=022 | Militante=Danyer Riveron | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=October | Año=2025
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_2  (10 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=19 | CI=000 | Militante=Jorge Sardiñas Vigoa | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=Octubre | Año=2025
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_23  (348 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=50 | CI=94081641324 | Militante=Yanier Verdia Diaz | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=Septiembre | Año=2025
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_27  (10 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=1 | CI=034 | Militante=Aniet Vega Hernández | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=October | Año=2025
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_32  (30 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=1 | CI=046 | Militante=Carlos López Ramos | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=October | Año=2025
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_47  (22 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=1 | CI=058 | Militante=Alverto Carmenates | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=October | Año=2025
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_6  (16 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=1 | CI=012 | Militante=Aniel Veloso González | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=October | Año=2025
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_7  (15 fila(s), 16 columna(s))
+  Columnas:
+    - id: INTEGER PK
+    - CI: TEXT
+    - Militante: TEXT
+    - Sal_1ra: REAL
+    - Desc_1ra: REAL
+    - Sal_2da: REAL
+    - Desc_2da: REAL
+    - Sal_total: REAL
+    - Desc_total: REAL
+    - Sal_Real: REAL
+    - Cuota: REAL
+    - Pagado: TEXT
+    - Metodo_Pago: TEXT
+    - Cod_Transferencia: TEXT
+    - Mes: TEXT
+    - Año: INTEGER
+  Muestra (1 fila(s)):
+    id=1 | CI=018 | Militante=Odalis Justo Morales | Sal_1ra=0.0 | Desc_1ra=0.0 | Sal_2da=0.0 | Desc_2da=0.0 | Sal_total=0.0 | Desc_total=0.0 | Sal_Real=0.0 | Cuota=0.0 | Pagado=No | Metodo_Pago= | Cod_Transferencia= | Mes=October | Año=2025
+
+==============================================================================
+ ANALISIS DE MILITANTES
+==============================================================================
+Columnas detectadas: CI=ci, Nombre=nombre, Nucleo=nucleo, Activo=None
+Columnas presentes: id, nucleo, ci, nombre
+
+Total de filas: 90
+Militantes por nucleo:
+  - 'Núcleo_I_15': 7
+  - 'Núcleo_I_2': 10
+  - 'Núcleo_I_23': 30
+  - 'Núcleo_I_27': 5
+  - 'Núcleo_I_32': 14
+  - 'Núcleo_I_47': 11
+  - 'Núcleo_I_6': 8
+  - 'Núcleo_I_7': 5
+  Nucleos distintos: 8
+
+CI vacias o nulas: 0
+CI duplicadas: 1 grupo(s)
+  - 'Desactivacion': 6 fila(s)
+CI no numericas (posibles estados): 11
+  - 'Desactivacion': 6 fila(s)
+  - 'Mover al I23': 1 fila(s)
+  - 'Fallecido': 1 fila(s)
+  - 'Mover al I7': 1 fila(s)
+  - 'Mover a Nucleo Zonal': 1 fila(s)
+  - 'MOver al I7': 1 fila(s)
+    Detalle:
+      'Desactivacion' | 'Omar García Alba' | 'Núcleo_I_32'
+      'Desactivacion' | 'Felipe Calvo Vives' | 'Núcleo_I_32'
+      'Desactivacion' | 'Jose Manuel Garcia (Manolito)' | 'Núcleo_I_32'
+      'Mover al I23' | 'Yudeisy Zaldivar' | 'Núcleo_I_32'
+      'Desactivacion' | 'Yolexi Lopez Chacón' | 'Núcleo_I_32'
+      'Desactivacion' | 'Yaumara Ayala Fernández' | 'Núcleo_I_32'
+      'Fallecido' | 'Carlos López Ramos' | 'Núcleo_I_32'
+      'Desactivacion' | 'Eduerdo Moronta' | 'Núcleo_I_32'
+      'Mover al I7' | 'Rolando Camalleres Alba' | 'Núcleo_I_32'
+      'Mover a Nucleo Zonal' | 'Pedro Salomón' | 'Núcleo_I_32'
+      'MOver al I7' | 'Nanker Marrero Robaina' | 'Núcleo_I_32'
+CI numericas de 3 digitos o menos (posibles codigos): 48
+  El destino exige CI UNIQUE y no vacia: las CI de estado deben importarse como inactivas con una CI sintetica unica.
+
+Nombres repetidos (normalizados): 2 grupo(s)
+  - 'yaumara ayala fernandez': 'Desactivacion'/'Núcleo_I_32', '80032915293'/'Núcleo_I_23'
+  - 'diana elena de leon jimenez': '053'/'Núcleo_I_32', '87022823510'/'Núcleo_I_23'
+
+La tabla no tiene columna 'activo': al importar se asumira activo=1.
+
+==============================================================================
+ ANALISIS DE TABLAS DE PAGOS / COTIZACIONES
+==============================================================================
+Tablas candidatas detectadas: 8
+  - Núcleo_I_15
+  - Núcleo_I_2
+  - Núcleo_I_23
+  - Núcleo_I_27
+  - Núcleo_I_32
+  - Núcleo_I_47
+  - Núcleo_I_6
+  - Núcleo_I_7
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_15  (21 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Septiembre': 7
+    - 'Octubre': 7
+    - 'October': 7
+    Mes vacio/NULL: 0
+  Valores de año:
+    - 2025: 21
+    Año vacio/NULL/0: 0
+  Valores de pagado:
+    - 'No': 21
+  Valores de metodo/forma de pago:
+    - '': 21
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 0
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_2  (10 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Octubre': 9
+    - None: 1
+    Mes vacio/NULL: 1
+  Valores de año:
+    - None: 1
+    - 2025: 9
+    Año vacio/NULL/0: 1
+  Valores de pagado:
+    - 'No': 9
+    - None: 1
+  Valores de metodo/forma de pago:
+    - '': 9
+    - None: 1
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 0
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_23  (348 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Octubre': 46
+    - 'Noviembre': 46
+    - 'Septiembre': 44
+    - 'Junio': 28
+    - 'Julio': 28
+    - 'Diciembre': 28
+    - 'Agosto': 28
+    - 'Mayo': 19
+    - 'Abril': 19
+    - 'Marzo': 16
+    - 'Febrero': 16
+    - 'Enero': 16
+    - None: 14
+    Mes vacio/NULL: 14
+  Valores de año:
+    - None: 14
+    - 2025: 48
+    - 2026: 286
+    Año vacio/NULL/0: 14
+  Valores de pagado:
+    - 'No': 236
+    - 'Sí': 98
+    - None: 14
+  Valores de metodo/forma de pago:
+    - '': 236
+    - 'Transferencia': 91
+    - None: 14
+    - 'Efectivo': 7
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 8
+    Ejemplos: '63072917066', '029', '030', '031', '032', '033', '00000000000', '01011101010'
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_27  (10 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Octubre': 5
+    - 'October': 5
+    Mes vacio/NULL: 0
+  Valores de año:
+    - 2025: 10
+    Año vacio/NULL/0: 0
+  Valores de pagado:
+    - 'No': 10
+  Valores de metodo/forma de pago:
+    - '': 10
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 0
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_32  (30 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Octubre': 15
+    - 'October': 15
+    Mes vacio/NULL: 0
+  Valores de año:
+    - 2025: 30
+    Año vacio/NULL/0: 0
+  Valores de pagado:
+    - 'No': 30
+  Valores de metodo/forma de pago:
+    - '': 30
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 12
+    Ejemplos: '046', '048', '040', '042', '052', '051', '039', '050', '049', '045', '044', '043'
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_47  (22 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Octubre': 11
+    - 'October': 11
+    Mes vacio/NULL: 0
+  Valores de año:
+    - 2025: 22
+    Año vacio/NULL/0: 0
+  Valores de pagado:
+    - 'No': 22
+  Valores de metodo/forma de pago:
+    - '': 22
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 0
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_6  (16 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Octubre': 8
+    - 'October': 8
+    Mes vacio/NULL: 0
+  Valores de año:
+    - 2025: 16
+    Año vacio/NULL/0: 0
+  Valores de pagado:
+    - 'No': 15
+    - 'Sí': 1
+  Valores de metodo/forma de pago:
+    - '': 15
+    - 'Efectivo': 1
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 0
+
+------------------------------------------------------------------------------
+TABLA: Núcleo_I_7  (15 fila(s))
+  Mapeo sugerido:
+    - CI -> CI (join con militantes)
+    - Mes -> pagos.mes
+    - Año -> pagos.anio
+    - Sal_1ra -> pagos.salario_1ra
+    - Desc_1ra -> pagos.desc_1ra
+    - Sal_2da -> pagos.salario_2da
+    - Desc_2da -> pagos.desc_2da
+    - Pagado -> pagos.pagado
+    - Metodo_Pago -> pagos.forma_pago
+    - Cod_Transferencia -> pagos.codigo_pago
+  Valores de mes:
+    - 'Octubre': 5
+    - 'October': 5
+    - 'Abril': 5
+    Mes vacio/NULL: 0
+  Valores de año:
+    - 2025: 10
+    - 2026: 5
+    Año vacio/NULL/0: 0
+  Valores de pagado:
+    - 'No': 14
+    - 'Sí': 1
+  Valores de metodo/forma de pago:
+    - '': 14
+    - 'Transferencia': 1
+  Claves repetidas (CI+mes+año): 0 grupo(s)
+  CI de pagos sin coincidencia en militantes: 0
+
+Total de filas en tablas candidatas: 472
+
+==============================================================================
+ SIMULACION DE VINCULACION PARA LA MIGRACION
+==============================================================================
+Militantes analizados: 90
+Filas de pago analizadas: 472
+Filas con periodo: 457
+Filas sin periodo (no importables): 15
+
+Vinculacion de filas con periodo:
+  - CI: 383
+  - NOMBRE: 68
+  - ALIAS_NUCLEO: 2
+  - ALIAS: 2
+  - NOMBRE_NUCLEO: 2
+
+Normalizacion de meses:
+  - 'Octubre': 106 fila(s)
+  - 'October' -> 'Octubre': 51 fila(s)
+  - 'Septiembre': 51 fila(s)
+  - 'Noviembre': 46 fila(s)
+  - 'Junio': 28 fila(s)
+  - 'Julio': 28 fila(s)
+  - 'Agosto': 28 fila(s)
+  - 'Diciembre': 28 fila(s)
+  - 'Abril': 24 fila(s)
+  - 'Mayo': 19 fila(s)
+  - 'Enero': 16 fila(s)
+  - 'Febrero': 16 fila(s)
+  - 'Marzo': 16 fila(s)
+
+Duplicados despues de normalizar el periodo: 51
+  - Identicos (se conserva uno): 49
+  - Con diferencias (requieren revision): 2
+    - militante=18 Octubre 2025: [('Núcleo_I_6', 8), ('Núcleo_I_6', 16)]
+    - militante=23 Octubre 2025: [('Núcleo_I_7', 5), ('Núcleo_I_7', 10)]
+
+Todas las filas con periodo se pudieron vincular.
+
+Filas sin mes/año (se omiten en la importacion): 15
+  - Núcleo_I_2 id=28 CI='89091834188' nombre='Dariel Morell Rosabal'
+  - Núcleo_I_23 id=147 CI='66091717260' nombre='Juan Carlos Lacaba Jofre'
+  - Núcleo_I_23 id=148 CI='78041420916' nombre='Yudeisy Zaldivar Agramonte'
+  - Núcleo_I_23 id=167 CI='00000000000' nombre='Diana de Leon'
+  - Núcleo_I_23 id=207 CI='51073003741' nombre='Jose Manuel Garcia Acosta'
+  - Núcleo_I_23 id=208 CI='54040103721' nombre='Eduardo Moronta Sarduy'
+  - Núcleo_I_23 id=209 CI='59050107887' nombre='Felipe Calvo Nieves'
+  - Núcleo_I_23 id=210 CI='65080505203' nombre='Omar Garcia Alva'
+  - Núcleo_I_23 id=211 CI='69092011439' nombre='Adelaida Marrero Nuñez'
+  - Núcleo_I_23 id=212 CI='70031304378' nombre='Yuleixis Lopez Chacon'
+  - Núcleo_I_23 id=213 CI='70090108802' nombre='Pedro Salomon Flores'
+  - Núcleo_I_23 id=214 CI='72050314869' nombre='ALIOSHA  RUIZ ACOSTA'
+  - Núcleo_I_23 id=215 CI='80032915293' nombre='Yaumara Ayala Fernandez'
+  - Núcleo_I_23 id=471 CI='76031210523' nombre='Alexander Massagé Álvares'
+  - Núcleo_I_23 id=472 CI='01011101010' nombre='Yisel Jaime Bofil'
+
+==============================================================================
+ RESUMEN PARA MIGRACION
+==============================================================================
+[FALTA] usuarios
+[PARCIAL] militantes: faltan columnas ['clave_nucleo', 'activo', 'creado_en']
+          columnas extra: ['nucleo']
+[FALTA] pagos
+[FALTA] auditoria
+[FALTA] configuracion
+
+Militantes a importar: 90 en 8 nucleo(s)
+ATENCION: 1 CI duplicada(s); la tabla destino tiene CI UNIQUE y exigira una decision.
+
+Pagos con periodo: 457
+  - Vinculados a un militante: 457
+  - Sin militante identificado: 0
+  - Duplicados a consolidar: 51
+  - Registros unicos estimados: 406
+Pagos sin periodo (se omiten): 15
+ATENCION: 2 duplicado(s) tienen valores diferentes y requieren revision manual.
+
+Notas:
+  - En el destino, 'pagos' tiene UNIQUE(militante_id, mes, anio).
+  - Los campos Sal_total, Desc_total, Sal_Real y Cuota se recalculan
+    en la app; no es necesario importarlos.
+  - 'Pagado' se normaliza a SI/NO y 'Metodo_Pago' a
+    EFECTIVO/TRANSFERENCIA.
+  - Las CI de pagos deben existir primero en 'militantes'.
